@@ -6,8 +6,7 @@
 
 - Factions
 
-   -
-
-   -
-
-   -
+   - Warfare
+   - Industrial
+   - Exploration
+   - Misc.
