@@ -1,0 +1,1 @@
+This wiki is upkept by [Omega], all entries must have a provided credit source at the bottom for the article writers.
